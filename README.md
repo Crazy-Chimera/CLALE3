@@ -153,6 +153,7 @@ automaticky jako EAC; peněžní platby, převody a smluvní nároky zůstávaj�
 Neprovádí automatické oslovení, smlouvy ani financování a regulatorní nepřípustnost blokuje EAP/EOP.
 Migrace `006_evo.sql` ukládá latentní signály, poptávku, nabídku, komplementaritu, kandidátní síťové varianty,
 predikce aktivace, priority, hodnotové snapshoty, rozhodnutí EVO, orchestrační události a RISE 6.0 záznamy.
+GAMBE z finální části `CLALE-3.0.txt` zatím nemá implementovaný discovery ani propojovací workflow; dostupný je pouze deterministický výpočet MGI v `evo.market_gap_index`. Specifikace neurčuje datový kontrakt ani algoritmus pro regionální párování, takže tyto části nejsou domýšleny.
 
 ## IZO Source Format
 
