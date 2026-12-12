@@ -20,9 +20,10 @@ Po implementaci kód zkontroluj, doplň nebo uprav cílené testy a spusť nejme
 
 ## 3. Zásady projektu
 
+- Nikdy neobcházej validaci, historii, provenienci, důkazy ani autorizační a regulatorní kontroly.
 - Používej stávající pomocné funkce, testovací vzory a závislosti; nepřidávej zbytečnou složitost.
-- Nepřidávej skrytou síťovou aktivitu ani externí akce bez výslovného schválení.
-- Respektuj bezpečnostní, validační, autorizační a datové invarianty projektu.
+- Nepřidávej skrytou síťovou aktivitu, blockchainové zápisy ani externí akce bez výslovného schválení.
+- IZO metadata jsou auditní data, nikoli náhrada testů, kontroly kódu nebo lidského rozhodnutí.
 - Aktualizuj související dokumentaci. Příklady použití udržuj jednoduché a reprodukovatelné.
 - Nasazení, produkční změny a jiné nevratné či externí akce prováděj pouze na výslovnou žádost a po ověření CI/CD a prostředí.
 
